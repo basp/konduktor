@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Konduktor.Tests/Konduktor.Tests.fsproj" />
+    <Project Path="src/Konduktor/Konduktor.fsproj" />
+  </Folder>
+</Solution>
